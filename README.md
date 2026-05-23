@@ -20,3 +20,7 @@ This is a full-stack personal portfolio website developed using HTML, CSS, JavaS
 
 ## Author
 Shreya Patil
+
+## live link
+https://6a114a74a38602e5f5023bca--magical-zuccutto-a112e1.netlify.app/
+
